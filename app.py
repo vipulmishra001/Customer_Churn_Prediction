@@ -9,6 +9,7 @@ import numpy as np
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
+import sklearn
 import streamlit as st
 from sklearn.metrics import (
     accuracy_score,
@@ -290,8 +291,7 @@ st.markdown("""
 # ============================================================
 # CACHED LOADERS & SCORING HELPERS
 # ============================================================
-@st.cache_resource
-def load_artifacts():
+def _read_pickles():
     with open("models/model.pkl", "rb") as f:
         best_model = pickle.load(f)
     with open("models/scaler.pkl", "rb") as f:
@@ -305,6 +305,22 @@ def load_artifacts():
             bundle = pickle.load(f)
 
     return best_model, scaler, columns, bundle
+
+
+@st.cache_resource
+def load_artifacts():
+    try:
+        best_model, scaler, columns, bundle = _read_pickles()
+        if bundle and bundle.get("sklearn_version") == sklearn.__version__:
+            return best_model, scaler, columns, bundle
+    except Exception:
+        pass
+
+    # Rebuild model pickles automatically if missing or running under a different scikit-learn version (e.g. Streamlit Cloud)
+    from model import train_and_evaluate
+
+    train_and_evaluate()
+    return _read_pickles()
 
 
 @st.cache_data(show_spinner=False)
