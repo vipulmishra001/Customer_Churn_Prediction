@@ -1,0 +1,501 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+HRK-0001,Male,1,Yes,No,8,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,80.43,657.73,Yes
+HRK-0002,Female,1,No,No,1,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),87.77,87.77,Yes
+HRK-0003,Male,0,No,No,1,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,No,Bank transfer (automatic),86.92,86.92,Yes
+HRK-0004,Male,0,No,No,2,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,89.85,187.58,Yes
+HRK-0005,Female,0,Yes,No,6,Yes,Yes,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,62.0,375.38,Yes
+HRK-0006,Female,0,Yes,No,1,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,75.08,78.47,No
+HRK-0007,Male,0,No,No,5,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),83.14,432.07,Yes
+HRK-0008,Male,1,No,No,6,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,86.59,494.46,Yes
+HRK-0009,Female,1,Yes,No,1,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,90.92,90.92,No
+HRK-0010,Female,0,Yes,No,45,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,89.9,4029.59,No
+HRK-0011,Female,0,Yes,Yes,3,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,87.86,271.41,Yes
+HRK-0012,Male,0,No,No,16,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,96.51,1574.81,Yes
+HRK-0013,Male,0,Yes,No,9,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,19.82,173.84,No
+HRK-0014,Male,0,Yes,No,3,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,80.31,230.16,Yes
+HRK-0015,Male,0,Yes,Yes,7,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,74.34,524.97,Yes
+HRK-0016,Male,0,No,No,20,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,26.42,537.66,Yes
+HRK-0017,Female,0,Yes,No,37,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),95.46,3531.93,Yes
+HRK-0018,Female,0,Yes,No,8,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Electronic check,100.78,822.59,Yes
+HRK-0019,Male,1,Yes,No,2,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,21.59,42.01,Yes
+HRK-0020,Female,1,No,Yes,6,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,One year,Yes,Electronic check,93.37,541.91,No
+HRK-0021,Male,0,No,No,3,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,90.83,277.18,Yes
+HRK-0022,Male,0,Yes,No,35,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),89.29,3189.08,Yes
+HRK-0023,Female,0,No,No,1,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),85.56,85.66,Yes
+HRK-0024,Female,1,Yes,No,4,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),70.62,274.0,No
+HRK-0025,Female,1,No,No,28,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),88.43,2592.91,Yes
+HRK-0026,Male,0,No,No,8,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,91.74,769.76,No
+HRK-0027,Female,0,Yes,No,9,No,No phone service,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),45.2,411.38,Yes
+HRK-0028,Female,0,No,No,2,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,26.49,54.56,Yes
+HRK-0029,Female,0,No,No,12,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,75.94,926.84,Yes
+HRK-0030,Male,0,Yes,Yes,21,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,25.16,527.58,No
+HRK-0031,Male,0,No,No,4,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check,82.44,340.68,Yes
+HRK-0032,Male,0,No,No,14,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,99.42,1358.83,Yes
+HRK-0033,Male,0,No,No,2,Yes,Yes,DSL,No,No,No,No,Yes,Yes,One year,Yes,Credit card (automatic),70.64,136.41,No
+HRK-0034,Male,0,No,No,6,No,No phone service,DSL,No,No,No,Yes,Yes,No,One year,No,Electronic check,39.66,235.39,Yes
+HRK-0035,Male,0,Yes,No,3,Yes,Yes,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,80.85,237.92,Yes
+HRK-0036,Female,0,No,No,3,Yes,No,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,59.19,186.29,Yes
+HRK-0037,Female,0,No,No,5,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,82.24,397.41,Yes
+HRK-0038,Male,0,Yes,No,46,No,No phone service,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),29.52,1350.1,Yes
+HRK-0039,Male,0,No,No,10,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),102.54,1022.02,Yes
+HRK-0040,Male,0,Yes,No,2,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,95.45,189.98,Yes
+HRK-0041,Female,0,No,No,4,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,80.09,322.51,Yes
+HRK-0042,Male,0,Yes,No,9,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Two year,Yes,Credit card (automatic),89.93,834.99,Yes
+HRK-0043,Male,1,No,Yes,21,No,No phone service,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),42.47,931.8,Yes
+HRK-0044,Female,0,No,Yes,5,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,Yes,Electronic check,112.79,573.99,No
+HRK-0045,Female,0,No,No,59,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Electronic check,100.36,5702.79,No
+HRK-0046,Female,1,No,No,14,Yes,No,DSL,Yes,No,Yes,No,No,No,One year,Yes,Electronic check,55.54,789.29,No
+HRK-0047,Female,1,Yes,No,6,No,No phone service,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,37.07,214.83,Yes
+HRK-0048,Female,0,No,Yes,23,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Electronic check,101.74,2390.09,No
+HRK-0049,Male,0,No,No,56,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,75.87,4409.64,Yes
+HRK-0050,Male,1,No,No,25,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,One year,Yes,Credit card (automatic),88.96,2321.02,Yes
+HRK-0051,Female,0,No,No,5,Yes,No,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,50.4,261.41,Yes
+HRK-0052,Female,0,No,No,20,Yes,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check,59.38,1137.55,Yes
+HRK-0053,Male,1,Yes,No,15,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,19.8,285.35,No
+HRK-0054,Female,0,No,No,5,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,95.59,469.75,Yes
+HRK-0055,Male,0,No,No,3,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Two year,Yes,Mailed check,78.35,244.16,Yes
+HRK-0056,Female,1,No,No,3,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,106.85,305.77,Yes
+HRK-0057,Male,0,No,No,2,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,53.16,104.76,Yes
+HRK-0058,Male,0,Yes,No,6,Yes,Yes,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,No,Mailed check,72.11,412.34,No
+HRK-0059,Male,1,Yes,No,4,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,93.25,381.81,Yes
+HRK-0060,Female,0,No,No,2,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,88.6,179.35,Yes
+HRK-0061,Female,0,Yes,No,46,Yes,No,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),66.88,2972.29,No
+HRK-0062,Male,0,No,No,45,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,105.79,4877.99,Yes
+HRK-0063,Female,0,Yes,No,14,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),101.07,1422.31,Yes
+HRK-0064,Female,0,Yes,No,7,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,No,Electronic check,84.14,596.63,Yes
+HRK-0065,Female,0,No,No,3,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,No,One year,Yes,Electronic check,98.22,292.14,Yes
+HRK-0066,Female,0,Yes,No,52,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Two year,No,Mailed check,84.34,4204.71,No
+HRK-0067,Male,1,No,No,8,Yes,Yes,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,58.03,482.87,Yes
+HRK-0068,Female,1,No,No,5,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,113.9,553.0,Yes
+HRK-0069,Female,0,Yes,Yes,13,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,23.71,305.68,No
+HRK-0070,Male,1,Yes,No,3,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,18.5,56.06,No
+HRK-0071,Female,1,No,No,6,Yes,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic),75.35,446.59,Yes
+HRK-0072,Female,1,No,No,5,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic),92.73,467.83,No
+HRK-0073,Female,0,No,No,1,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),94.88,94.88,Yes
+HRK-0074,Male,0,Yes,No,4,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),103.68,434.6,Yes
+HRK-0075,Male,0,No,No,2,Yes,No,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),67.05,129.84,Yes
+HRK-0076,Female,0,No,No,3,Yes,No,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,73.61,214.31,Yes
+HRK-0077,Female,1,No,Yes,4,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,One year,No,Mailed check,94.56,377.19,Yes
+HRK-0078,Female,1,Yes,Yes,4,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,77.44,308.2,Yes
+HRK-0079,Female,0,No,No,5,No,No phone service,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,53.57,270.64,No
+HRK-0080,Female,1,No,No,56,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,No,Credit card (automatic),86.35,4952.28,No
+HRK-0081,Male,0,No,No,4,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,81.67,333.53,Yes
+HRK-0082,Male,0,No,No,2,Yes,Yes,DSL,No,Yes,Yes,No,Yes,No,Two year,Yes,Electronic check,72.4,138.15,No
+HRK-0083,Female,0,Yes,No,6,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,86.5,517.96,Yes
+HRK-0084,Male,0,No,Yes,38,Yes,Yes,DSL,No,No,Yes,No,No,No,Month-to-month,No,Electronic check,55.46,2158.93,No
+HRK-0085,Male,0,No,No,6,Yes,Yes,DSL,Yes,No,No,No,Yes,No,Month-to-month,No,Electronic check,66.23,390.8,No
+HRK-0086,Male,0,No,Yes,19,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,87.27,1683.92,No
+HRK-0087,Male,0,No,No,2,Yes,No,Fiber optic,No,No,No,No,Yes,No,Two year,No,Electronic check,79.89,155.15,No
+HRK-0088,Female,0,No,No,10,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),75.96,794.68,Yes
+HRK-0089,Female,1,Yes,No,19,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,82.38,1638.13,Yes
+HRK-0090,Male,0,Yes,No,4,Yes,Yes,DSL,Yes,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,65.47,264.32,Yes
+HRK-0091,Female,0,Yes,Yes,6,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,No,One year,Yes,Bank transfer (automatic),84.59,486.51,No
+HRK-0092,Female,0,Yes,No,7,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,79.61,554.98,Yes
+HRK-0093,Female,0,No,No,2,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,83.3,164.64,Yes
+HRK-0094,Female,0,No,No,5,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,88.85,423.99,Yes
+HRK-0095,Female,1,Yes,No,52,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,One year,Yes,Electronic check,93.06,4655.75,No
+HRK-0096,Female,1,No,No,47,Yes,Yes,DSL,No,No,No,No,Yes,Yes,One year,Yes,Electronic check,66.22,3039.08,No
+HRK-0097,Female,0,Yes,No,5,Yes,Yes,DSL,No,No,No,No,Yes,No,Month-to-month,No,Mailed check,61.33,319.09,No
+HRK-0098,Male,0,No,No,26,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,94.13,2353.9,Yes
+HRK-0099,Female,0,Yes,Yes,18,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Electronic check,104.48,1821.21,Yes
+HRK-0100,Male,0,No,No,39,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,86.54,3416.43,No
+HRK-0101,Male,0,No,No,12,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,75.1,923.97,No
+HRK-0102,Female,0,No,No,6,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,80.7,474.38,Yes
+HRK-0103,Male,1,Yes,No,6,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,22.25,140.15,No
+HRK-0104,Male,1,No,No,4,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),101.02,399.98,No
+HRK-0105,Male,0,No,No,50,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),79.94,4051.02,Yes
+HRK-0106,Female,1,No,No,16,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,95.5,1588.16,Yes
+HRK-0107,Female,0,Yes,No,4,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,93.63,386.38,Yes
+HRK-0108,Female,0,Yes,Yes,6,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No,Two year,Yes,Electronic check,94.97,578.51,No
+HRK-0109,Female,0,No,No,46,Yes,No,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),65.32,2972.22,Yes
+HRK-0110,Male,0,No,No,8,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,95.17,774.79,Yes
+HRK-0111,Male,0,No,No,54,Yes,Yes,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,80.73,4412.54,No
+HRK-0112,Female,1,Yes,No,6,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,89.78,514.29,Yes
+HRK-0113,Male,0,No,No,3,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Electronic check,101.1,289.95,No
+HRK-0114,Female,0,No,No,58,No,No phone service,DSL,No,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),55.35,3069.99,No
+HRK-0115,Female,0,No,No,17,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,91.39,1618.35,Yes
+HRK-0116,Male,0,No,Yes,40,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Credit card (automatic),98.76,3768.92,Yes
+HRK-0117,Male,0,No,No,53,Yes,No,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,60.06,3125.81,Yes
+HRK-0118,Female,1,No,Yes,3,Yes,Yes,DSL,Yes,No,No,No,No,Yes,One year,Yes,Credit card (automatic),66.34,198.6,No
+HRK-0119,Female,0,No,Yes,3,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,92.21,283.33,Yes
+HRK-0120,Female,0,No,No,5,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,101.23,505.65,Yes
+HRK-0121,Female,0,No,Yes,5,Yes,No,DSL,No,No,Yes,No,Yes,No,Two year,Yes,Electronic check,58.69,285.65,No
+HRK-0122,Female,1,No,No,4,Yes,No,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,64.24,266.73,No
+HRK-0123,Female,1,Yes,No,28,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),90.98,2648.34,No
+HRK-0124,Male,0,Yes,No,22,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,20.67,453.95,No
+HRK-0125,Male,0,Yes,Yes,21,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,One year,Yes,Mailed check,84.1,1843.59,No
+HRK-0126,Female,0,Yes,No,9,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,19.5,179.82,No
+HRK-0127,Female,0,No,No,15,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,26.62,405.52,No
+HRK-0128,Male,0,Yes,Yes,54,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),73.37,3987.47,No
+HRK-0129,Female,0,Yes,No,2,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),92.44,186.29,Yes
+HRK-0130,Male,1,Yes,No,1,Yes,Yes,DSL,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),73.61,73.61,No
+HRK-0131,Female,1,No,Yes,3,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,94.27,287.69,No
+HRK-0132,Male,0,No,No,28,Yes,Yes,DSL,No,No,Yes,Yes,Yes,Yes,One year,Yes,Electronic check,81.93,2214.19,No
+HRK-0133,Female,1,No,No,19,No,No phone service,DSL,No,Yes,No,Yes,No,Yes,One year,No,Electronic check,44.55,843.92,No
+HRK-0134,Male,0,Yes,No,22,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,104.51,2191.04,Yes
+HRK-0135,Male,0,No,No,5,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),22.79,111.19,Yes
+HRK-0136,Female,1,No,No,4,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),91.91,370.15,Yes
+HRK-0137,Female,0,Yes,No,9,No,No phone service,DSL,No,No,No,No,Yes,No,One year,Yes,Electronic check,35.83,310.82,Yes
+HRK-0138,Male,0,No,No,20,Yes,No,DSL,No,No,No,Yes,Yes,No,Month-to-month,No,Electronic check,60.98,1171.63,Yes
+HRK-0139,Female,1,No,No,4,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Mailed check,76.58,301.81,Yes
+HRK-0140,Male,0,No,No,4,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),96.3,392.11,Yes
+HRK-0141,Female,1,Yes,Yes,5,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,96.41,489.86,Yes
+HRK-0142,Female,0,No,Yes,11,Yes,Yes,DSL,No,No,No,No,No,Yes,Month-to-month,No,Electronic check,60.49,646.29,No
+HRK-0143,Male,0,No,No,4,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),95.15,386.21,Yes
+HRK-0144,Male,0,Yes,No,3,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,21.19,61.05,No
+HRK-0145,Male,0,No,No,9,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),99.26,914.78,Yes
+HRK-0146,Male,1,Yes,Yes,1,Yes,No,Fiber optic,No,No,No,No,No,Yes,One year,Yes,Electronic check,81.88,81.88,No
+HRK-0147,Male,0,Yes,No,18,Yes,No,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,68.65,1252.54,No
+HRK-0148,Male,0,No,No,14,No,No phone service,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),49.08,684.13,Yes
+HRK-0149,Female,1,No,No,17,Yes,No,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,No,Mailed check,66.28,1133.03,Yes
+HRK-0150,Female,1,No,Yes,8,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,85.51,704.08,No
+HRK-0151,Male,0,Yes,No,2,Yes,No,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,65.66,129.33,Yes
+HRK-0152,Female,0,Yes,Yes,4,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,87.75,361.1,Yes
+HRK-0153,Female,0,No,No,7,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),85.89,601.47,Yes
+HRK-0154,Female,0,No,No,19,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,107.3,1943.41,No
+HRK-0155,Male,0,Yes,No,3,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,90.92,279.82,Yes
+HRK-0156,Male,0,Yes,No,4,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,One year,No,Electronic check,89.76,354.74,Yes
+HRK-0157,Male,1,No,No,4,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,Yes,Electronic check,100.38,388.98,Yes
+HRK-0158,Male,1,No,Yes,16,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),92.48,1406.18,No
+HRK-0159,Female,0,No,No,3,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,No,Credit card (automatic),87.45,263.97,Yes
+HRK-0160,Male,0,No,No,29,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No,One year,No,Bank transfer (automatic),97.36,2914.03,No
+HRK-0161,Male,1,Yes,No,8,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,No,Mailed check,105.78,838.04,No
+HRK-0162,Female,0,No,No,6,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,No,Mailed check,99.73,599.27,Yes
+HRK-0163,Female,0,Yes,No,33,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,99.51,3428.16,Yes
+HRK-0164,Male,0,No,No,8,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),91.79,701.25,Yes
+HRK-0165,Male,1,No,No,5,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,85.99,417.69,Yes
+HRK-0166,Female,1,No,Yes,15,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),71.19,1082.83,Yes
+HRK-0167,Female,0,No,Yes,5,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,92.38,462.3,Yes
+HRK-0168,Male,1,No,No,3,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Electronic check,84.35,250.95,No
+HRK-0169,Male,1,Yes,No,10,Yes,No,DSL,No,No,No,No,No,No,One year,Yes,Bank transfer (automatic),43.5,422.45,No
+HRK-0170,Male,0,No,No,28,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Electronic check,96.18,2756.88,No
+HRK-0171,Male,0,Yes,No,20,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,No,Electronic check,85.4,1683.81,Yes
+HRK-0172,Female,1,No,Yes,51,Yes,Yes,DSL,Yes,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),64.0,3224.65,Yes
+HRK-0173,Male,0,No,No,4,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,96.23,399.5,Yes
+HRK-0174,Female,0,No,No,5,Yes,Yes,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),79.66,403.27,Yes
+HRK-0175,Female,0,No,No,2,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,Two year,Yes,Electronic check,100.57,199.78,Yes
+HRK-0176,Male,0,No,No,4,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,Yes,Bank transfer (automatic),98.63,382.85,No
+HRK-0177,Male,1,Yes,Yes,8,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,85.56,716.5,Yes
+HRK-0178,Male,1,No,Yes,59,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,74.53,4425.49,Yes
+HRK-0179,Female,1,No,No,12,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,No,Electronic check,101.94,1177.57,Yes
+HRK-0180,Female,0,No,Yes,6,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,92.54,576.09,Yes
+HRK-0181,Male,1,No,No,9,Yes,Yes,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,81.39,701.78,No
+HRK-0182,Female,0,No,No,18,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,One year,No,Electronic check,88.44,1523.82,Yes
+HRK-0183,Male,1,No,Yes,6,Yes,No,Fiber optic,No,No,No,No,No,Yes,One year,Yes,Electronic check,83.53,481.02,Yes
+HRK-0184,Female,0,Yes,No,45,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,84.86,3815.86,No
+HRK-0185,Female,0,No,No,1,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),95.11,95.11,No
+HRK-0186,Male,0,Yes,Yes,6,No,No phone service,DSL,Yes,No,No,No,Yes,Yes,One year,Yes,Electronic check,49.56,295.81,No
+HRK-0187,Female,0,Yes,No,36,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,96.27,3558.73,Yes
+HRK-0188,Male,0,No,No,4,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),76.4,292.69,Yes
+HRK-0189,Male,0,No,No,50,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,96.88,5013.86,Yes
+HRK-0190,Female,1,Yes,No,56,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,76.99,4391.08,Yes
+HRK-0191,Female,1,No,No,43,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,One year,No,Electronic check,91.89,3951.63,Yes
+HRK-0192,Female,0,Yes,No,14,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,77.08,1052.21,Yes
+HRK-0193,Female,1,Yes,No,15,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,82.07,1226.82,Yes
+HRK-0194,Male,1,No,No,1,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,72.03,72.03,Yes
+HRK-0195,Female,0,Yes,No,17,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,18.83,312.6,Yes
+HRK-0196,Female,0,Yes,Yes,4,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,73.65,286.99,Yes
+HRK-0197,Male,0,No,No,5,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,25.39,124.85,No
+HRK-0198,Male,0,No,No,16,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,74.9,1169.73,Yes
+HRK-0199,Male,1,Yes,No,2,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),78.25,157.18,Yes
+HRK-0200,Male,0,No,No,36,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,103.82,3552.57,No
+HRK-0201,Male,0,Yes,No,3,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,96.2,280.6,Yes
+HRK-0202,Male,0,No,No,4,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,91.25,346.76,Yes
+HRK-0203,Female,0,No,No,5,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,67.31,344.14,No
+HRK-0204,Male,1,No,No,3,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,101.56,306.13,Yes
+HRK-0205,Female,0,Yes,No,3,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,One year,No,Electronic check,83.87,248.44,Yes
+HRK-0206,Male,0,No,No,20,Yes,Yes,Fiber optic,Yes,No,No,No,No,No,Month-to-month,No,Credit card (automatic),82.69,1680.77,Yes
+HRK-0207,Female,0,No,No,8,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,47.81,379.13,Yes
+HRK-0208,Female,0,No,No,1,Yes,Yes,DSL,No,Yes,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),56.41,56.78,No
+HRK-0209,Female,0,No,No,4,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,70.19,276.9,No
+HRK-0210,Female,0,No,No,2,Yes,No,Fiber optic,No,No,No,No,Yes,No,One year,Yes,Electronic check,83.94,172.8,Yes
+HRK-0211,Female,0,No,No,2,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,92.56,176.42,Yes
+HRK-0212,Male,0,Yes,No,6,Yes,Yes,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),69.77,413.17,No
+HRK-0213,Male,1,No,No,5,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,No,Electronic check,92.25,439.79,Yes
+HRK-0214,Male,0,Yes,No,12,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,Two year,Yes,Electronic check,91.81,1081.17,No
+HRK-0215,Female,0,No,No,1,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,79.14,79.14,Yes
+HRK-0216,Male,0,No,Yes,12,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Mailed check,72.25,842.75,Yes
+HRK-0217,Male,1,Yes,No,18,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,92.59,1740.38,No
+HRK-0218,Male,1,No,No,3,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,82.48,235.53,Yes
+HRK-0219,Female,0,No,Yes,6,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,70.01,420.74,Yes
+HRK-0220,Male,0,Yes,Yes,5,Yes,Yes,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,74.45,388.63,Yes
+HRK-0221,Male,0,No,No,36,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,85.75,3237.51,Yes
+HRK-0222,Male,0,No,No,15,Yes,Yes,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),56.98,875.87,No
+HRK-0223,Female,0,No,No,1,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,One year,Yes,Electronic check,96.04,96.04,No
+HRK-0224,Female,0,No,No,14,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),112.41,1651.15,No
+HRK-0225,Female,0,No,No,44,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,84.99,3704.72,No
+HRK-0226,Male,0,No,Yes,5,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,One year,Yes,Mailed check,88.85,431.98,No
+HRK-0227,Female,0,No,No,5,Yes,Yes,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,70.48,341.92,No
+HRK-0228,Male,0,Yes,No,4,No,No phone service,DSL,Yes,No,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),54.93,215.38,No
+HRK-0229,Female,1,Yes,No,5,Yes,Yes,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Mailed check,78.54,403.3,No
+HRK-0230,Female,0,No,No,1,Yes,Yes,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,59.15,60.61,Yes
+HRK-0231,Female,0,No,No,37,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),92.37,3376.18,Yes
+HRK-0232,Male,0,Yes,No,3,Yes,No,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,51.73,161.91,Yes
+HRK-0233,Male,0,Yes,No,1,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Mailed check,105.21,105.21,Yes
+HRK-0234,Female,0,Yes,No,4,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,102.51,423.52,Yes
+HRK-0235,Female,0,No,No,6,Yes,Yes,DSL,No,No,No,No,No,No,One year,Yes,Electronic check,51.23,322.5,No
+HRK-0236,Male,0,No,Yes,27,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check,88.31,2433.59,No
+HRK-0237,Female,0,Yes,Yes,18,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),25.21,441.65,No
+HRK-0238,Male,0,No,No,2,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,23.98,50.09,No
+HRK-0239,Female,0,No,No,13,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),83.68,1131.55,Yes
+HRK-0240,Male,0,No,No,6,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,105.24,628.24,Yes
+HRK-0241,Male,0,No,No,6,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,29.08,171.63,No
+HRK-0242,Female,0,Yes,No,17,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,24.18,406.71,Yes
+HRK-0243,Female,1,Yes,No,6,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,70.16,421.42,Yes
+HRK-0244,Male,1,No,Yes,22,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,98.39,2084.42,No
+HRK-0245,Female,1,Yes,Yes,6,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,99.98,622.63,Yes
+HRK-0246,Female,0,No,No,1,Yes,No,DSL,Yes,No,No,Yes,No,No,Month-to-month,Yes,Mailed check,56.16,56.72,Yes
+HRK-0247,Male,1,Yes,No,15,Yes,Yes,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,No,Electronic check,70.22,1011.07,No
+HRK-0248,Female,1,No,No,1,Yes,Yes,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),68.08,68.08,Yes
+HRK-0249,Female,0,No,No,18,Yes,No,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),65.57,1212.16,No
+HRK-0250,Female,0,No,No,18,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,One year,No,Electronic check,92.35,1637.45,No
+HRK-0251,Female,0,Yes,No,4,Yes,No,Fiber optic,No,No,No,No,No,Yes,One year,Yes,Credit card (automatic),75.63,313.97,Yes
+HRK-0252,Female,1,No,No,5,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,94.8,451.23,No
+HRK-0253,Male,0,No,No,3,Yes,No,Fiber optic,No,No,No,No,No,Yes,One year,No,Bank transfer (automatic),79.95,246.44,No
+HRK-0254,Female,0,No,No,14,Yes,Yes,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,59.48,833.13,Yes
+HRK-0255,Male,0,Yes,No,6,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,82.32,486.75,Yes
+HRK-0256,Female,0,No,Yes,6,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,71.99,420.82,No
+HRK-0257,Female,1,Yes,No,2,No,No phone service,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),44.25,85.63,No
+HRK-0258,Male,0,Yes,No,3,Yes,Yes,DSL,Yes,No,Yes,No,Yes,No,One year,Yes,Electronic check,71.94,218.89,No
+HRK-0259,Male,0,No,No,6,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,Yes,One year,Yes,Electronic check,96.96,571.99,Yes
+HRK-0260,Male,1,No,Yes,6,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),95.64,567.87,Yes
+HRK-0261,Female,0,No,No,5,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),94.57,490.51,Yes
+HRK-0262,Female,0,No,No,6,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,No,Two year,No,Electronic check,90.21,541.23,No
+HRK-0263,Male,0,No,Yes,4,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,111.59,448.88,Yes
+HRK-0264,Female,1,Yes,No,21,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,68.8,1384.38,Yes
+HRK-0265,Male,1,No,Yes,39,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,One year,No,Electronic check,87.16,3260.45,Yes
+HRK-0266,Male,0,Yes,No,1,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),100.82,101.47,Yes
+HRK-0267,Male,0,No,No,33,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,83.32,2669.11,Yes
+HRK-0268,Female,1,No,No,5,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),96.09,461.14,No
+HRK-0269,Male,0,No,No,5,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,No,Electronic check,86.13,412.7,Yes
+HRK-0270,Male,0,No,No,55,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,Yes,One year,No,Electronic check,97.23,5556.83,No
+HRK-0271,Female,1,No,No,45,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),77.89,3581.59,No
+HRK-0272,Female,1,Yes,No,4,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,93.48,365.91,Yes
+HRK-0273,Male,0,No,No,21,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,97.41,2007.07,Yes
+HRK-0274,Female,0,No,No,31,Yes,Yes,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,68.1,2158.22,Yes
+HRK-0275,Male,0,No,No,1,Yes,No,DSL,No,No,No,No,No,Yes,One year,No,Bank transfer (automatic),53.47,53.47,No
+HRK-0276,Male,0,No,No,44,No,No phone service,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,39.47,1746.29,Yes
+HRK-0277,Female,0,No,No,59,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),96.05,5543.27,No
+HRK-0278,Male,1,Yes,No,4,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,One year,Yes,Bank transfer (automatic),83.78,328.58,Yes
+HRK-0279,Male,0,Yes,No,2,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,26.09,49.92,Yes
+HRK-0280,Female,0,No,No,2,Yes,Yes,DSL,No,No,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),69.03,141.87,No
+HRK-0281,Female,0,No,No,9,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,93.39,871.99,Yes
+HRK-0282,Male,0,No,No,2,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,83.19,161.78,Yes
+HRK-0283,Female,0,Yes,No,2,No,No phone service,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,60.56,126.31,Yes
+HRK-0284,Male,0,Yes,No,4,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Electronic check,100.69,396.02,Yes
+HRK-0285,Female,0,No,Yes,4,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),94.4,392.7,Yes
+HRK-0286,Male,0,No,Yes,2,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),91.9,176.22,No
+HRK-0287,Male,1,No,No,3,Yes,Yes,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,60.33,181.78,No
+HRK-0288,Female,0,No,No,19,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),73.82,1357.81,Yes
+HRK-0289,Female,0,No,No,11,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,21.44,225.26,No
+HRK-0290,Male,0,Yes,No,6,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,85.56,538.31,Yes
+HRK-0291,Female,0,No,No,13,Yes,Yes,Fiber optic,Yes,No,No,No,No,No,Two year,Yes,Electronic check,80.96,1029.53,No
+HRK-0292,Male,0,Yes,No,6,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,90.35,527.58,No
+HRK-0293,Male,1,No,No,3,Yes,No,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,54.96,169.69,Yes
+HRK-0294,Female,0,No,No,39,Yes,No,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),63.31,2575.81,No
+HRK-0295,Male,0,No,No,5,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,95.78,493.6,Yes
+HRK-0296,Male,0,No,Yes,4,Yes,Yes,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,59.3,246.06,Yes
+HRK-0297,Male,0,No,No,15,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,One year,Yes,Bank transfer (automatic),90.19,1377.21,Yes
+HRK-0298,Female,0,No,Yes,55,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,69.62,3940.72,No
+HRK-0299,Male,0,Yes,No,5,Yes,Yes,DSL,Yes,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,61.74,312.53,No
+HRK-0300,Female,1,Yes,No,1,No,No phone service,DSL,No,No,Yes,No,No,Yes,Month-to-month,No,Electronic check,42.71,44.38,Yes
+HRK-0301,Female,1,Yes,No,1,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,21.27,21.27,Yes
+HRK-0302,Male,0,No,No,1,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,92.71,96.75,Yes
+HRK-0303,Female,0,No,Yes,6,Yes,Yes,DSL,Yes,No,Yes,No,No,Yes,One year,No,Electronic check,70.6,433.64,Yes
+HRK-0304,Female,0,No,No,4,Yes,Yes,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),59.75,248.56,Yes
+HRK-0305,Male,0,No,Yes,2,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),93.88,188.48,No
+HRK-0306,Male,0,Yes,No,5,Yes,No,DSL,No,No,No,No,Yes,No,One year,No,Electronic check,55.94,282.92,Yes
+HRK-0307,Female,1,Yes,No,6,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),22.34,131.05,No
+HRK-0308,Female,0,No,No,5,Yes,No,DSL,No,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check,57.86,288.61,Yes
+HRK-0309,Male,0,No,No,2,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Electronic check,105.96,222.51,No
+HRK-0310,Female,0,No,Yes,3,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,One year,No,Electronic check,90.27,276.81,Yes
+HRK-0311,Male,0,Yes,No,3,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,72.89,216.03,Yes
+HRK-0312,Male,0,No,No,5,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,66.24,336.97,Yes
+HRK-0313,Male,0,No,No,20,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,94.31,1827.76,Yes
+HRK-0314,Male,0,No,No,22,Yes,No,Fiber optic,Yes,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,88.97,1901.73,Yes
+HRK-0315,Male,1,Yes,Yes,1,No,No phone service,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),46.41,46.45,No
+HRK-0316,Female,0,Yes,No,8,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),94.42,743.08,No
+HRK-0317,Male,1,Yes,No,6,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,No,Electronic check,84.22,491.32,Yes
+HRK-0318,Male,0,Yes,No,2,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),44.79,93.76,Yes
+HRK-0319,Male,1,No,Yes,6,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,Yes,Electronic check,108.22,622.68,No
+HRK-0320,Male,1,No,Yes,58,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),72.62,4059.93,No
+HRK-0321,Female,0,No,No,5,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),81.3,400.06,Yes
+HRK-0322,Female,0,No,No,40,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,88.87,3427.06,Yes
+HRK-0323,Female,1,No,No,17,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),91.11,1482.66,Yes
+HRK-0324,Male,0,No,No,54,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,No,Mailed check,98.82,5323.8,Yes
+HRK-0325,Female,0,Yes,No,5,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),96.58,475.59,Yes
+HRK-0326,Male,0,Yes,No,19,No,No phone service,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,50.33,987.78,No
+HRK-0327,Male,0,No,No,6,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),101.35,613.44,No
+HRK-0328,Male,1,Yes,No,6,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,99.43,616.0,Yes
+HRK-0329,Male,0,No,No,19,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,94.18,1805.95,Yes
+HRK-0330,Female,0,No,No,2,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),27.02,52.22,No
+HRK-0331,Female,1,Yes,No,3,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,87.08,267.56,Yes
+HRK-0332,Female,0,No,No,1,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,92.65,92.65,Yes
+HRK-0333,Female,1,No,Yes,3,No,No phone service,DSL,No,No,No,No,Yes,No,Month-to-month,No,Electronic check,36.12,110.29,No
+HRK-0334,Male,0,No,No,15,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,76.53,1101.55,No
+HRK-0335,Male,1,No,No,21,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,90.02,1854.92,No
+HRK-0336,Male,0,No,No,2,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,90.66,181.88,Yes
+HRK-0337,Female,0,Yes,No,6,No,No phone service,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,53.88,319.71,Yes
+HRK-0338,Female,0,Yes,Yes,1,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),97.77,97.77,Yes
+HRK-0339,Female,0,No,Yes,19,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,68.0,1238.02,Yes
+HRK-0340,Male,0,Yes,No,9,Yes,Yes,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,63.05,586.36,Yes
+HRK-0341,Male,0,Yes,No,14,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,One year,Yes,Electronic check,75.82,1030.59,Yes
+HRK-0342,Male,1,Yes,No,59,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,One year,Yes,Electronic check,79.51,4623.21,No
+HRK-0343,Male,0,Yes,No,21,Yes,No,DSL,No,Yes,No,No,No,No,One year,Yes,Bank transfer (automatic),50.48,1061.64,No
+HRK-0344,Male,0,No,No,4,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,23.0,95.5,No
+HRK-0345,Female,0,No,No,18,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Electronic check,98.42,1723.54,Yes
+HRK-0346,Female,0,No,No,50,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),91.82,4487.45,Yes
+HRK-0347,Female,1,Yes,No,41,Yes,No,Fiber optic,No,No,Yes,No,No,No,One year,Yes,Electronic check,74.62,3182.77,Yes
+HRK-0348,Female,0,No,No,39,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,No,Electronic check,97.76,3844.08,No
+HRK-0349,Male,1,Yes,No,8,Yes,No,DSL,No,No,No,No,Yes,No,One year,Yes,Mailed check,55.55,440.86,No
+HRK-0350,Male,0,No,Yes,12,Yes,No,DSL,No,No,No,No,Yes,Yes,One year,Yes,Mailed check,65.08,768.7,No
+HRK-0351,Female,0,No,No,2,Yes,No,Fiber optic,No,No,No,No,No,Yes,Two year,Yes,Mailed check,78.88,154.09,No
+HRK-0352,Male,1,Yes,No,20,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,84.25,1717.23,Yes
+HRK-0353,Male,0,No,Yes,40,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,83.83,3300.73,Yes
+HRK-0354,Female,1,No,No,12,No,No phone service,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,32.1,382.41,Yes
+HRK-0355,Female,1,No,Yes,2,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic),93.27,193.9,No
+HRK-0356,Female,0,No,Yes,19,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,100.57,1897.73,Yes
+HRK-0357,Male,0,No,No,11,Yes,Yes,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,60.01,658.47,Yes
+HRK-0358,Male,0,No,No,17,Yes,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,73.19,1207.35,Yes
+HRK-0359,Female,0,No,No,21,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,25.68,535.48,No
+HRK-0360,Male,0,No,No,5,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,79.57,384.31,Yes
+HRK-0361,Female,0,No,No,6,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,89.25,534.37,No
+HRK-0362,Male,0,No,No,2,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,24.21,47.94,No
+HRK-0363,Female,0,Yes,No,2,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),93.97,183.63,Yes
+HRK-0364,Female,1,Yes,No,3,Yes,No,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,62.54,194.16,No
+HRK-0365,Female,1,Yes,No,1,Yes,Yes,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,59.2,60.6,Yes
+HRK-0366,Male,0,No,Yes,10,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,No,Credit card (automatic),78.44,793.21,Yes
+HRK-0367,Male,0,No,No,34,Yes,Yes,DSL,No,No,Yes,No,No,Yes,Month-to-month,No,Electronic check,65.61,2121.03,Yes
+HRK-0368,Male,0,No,No,4,Yes,Yes,DSL,Yes,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),67.69,258.88,Yes
+HRK-0369,Female,1,Yes,No,3,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Two year,Yes,Mailed check,89.65,261.38,Yes
+HRK-0370,Female,0,Yes,No,2,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),75.81,151.99,Yes
+HRK-0371,Female,0,No,No,16,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,One year,No,Electronic check,89.42,1376.5,No
+HRK-0372,Female,0,No,No,18,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,23.07,433.87,No
+HRK-0373,Female,0,No,No,2,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,21.89,43.66,No
+HRK-0374,Male,0,Yes,No,47,Yes,No,DSL,No,No,No,No,Yes,Yes,One year,Yes,Mailed check,65.1,3019.15,No
+HRK-0375,Female,0,No,No,6,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,83.8,525.75,Yes
+HRK-0376,Male,0,Yes,Yes,18,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,25.11,448.14,No
+HRK-0377,Male,0,No,No,2,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,76.41,153.15,Yes
+HRK-0378,Male,0,Yes,Yes,8,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),95.94,763.04,Yes
+HRK-0379,Male,0,No,No,22,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Two year,No,Electronic check,89.32,1966.65,No
+HRK-0380,Male,1,No,No,6,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),73.99,446.25,Yes
+HRK-0381,Female,1,No,No,2,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,94.55,190.19,No
+HRK-0382,Female,1,No,No,6,Yes,No,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,62.89,383.22,Yes
+HRK-0383,Male,0,No,No,6,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,27.61,161.14,Yes
+HRK-0384,Male,0,No,No,5,Yes,Yes,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,61.78,313.03,Yes
+HRK-0385,Male,1,No,No,6,No,No phone service,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,50.17,306.05,Yes
+HRK-0386,Female,1,No,Yes,16,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),91.68,1407.96,Yes
+HRK-0387,Female,1,Yes,No,2,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),103.13,198.18,Yes
+HRK-0388,Male,0,No,No,8,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,76.62,621.0,Yes
+HRK-0389,Female,0,No,No,3,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,102.07,308.73,Yes
+HRK-0390,Female,0,No,No,5,Yes,No,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),62.68,299.42,No
+HRK-0391,Female,0,No,No,11,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,26.63,282.25,No
+HRK-0392,Male,1,No,No,9,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,85.79,747.6,Yes
+HRK-0393,Female,0,No,No,10,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,80.84,783.16,Yes
+HRK-0394,Male,0,No,Yes,1,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,19.78,20.3,No
+HRK-0395,Male,0,No,Yes,3,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,No,Electronic check,84.55,244.6,Yes
+HRK-0396,Male,0,No,No,10,Yes,Yes,DSL,Yes,No,Yes,No,No,Yes,Two year,Yes,Electronic check,69.76,727.3,No
+HRK-0397,Male,1,No,No,8,Yes,Yes,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,80.29,674.39,Yes
+HRK-0398,Female,1,No,No,1,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,84.09,86.34,Yes
+HRK-0399,Male,0,No,Yes,2,Yes,No,DSL,No,No,No,No,Yes,Yes,Two year,Yes,Electronic check,64.22,130.84,No
+HRK-0400,Male,0,Yes,No,24,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,24.71,619.97,No
+HRK-0401,Male,0,No,No,3,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,105.7,325.72,Yes
+HRK-0402,Female,0,No,No,3,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,81.09,237.74,Yes
+HRK-0403,Male,0,No,No,20,Yes,Yes,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check,80.67,1672.85,Yes
+HRK-0404,Male,1,No,Yes,4,Yes,No,DSL,No,No,No,No,No,Yes,Two year,Yes,Electronic check,52.69,207.75,No
+HRK-0405,Male,0,Yes,No,5,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,91.19,450.49,Yes
+HRK-0406,Female,1,Yes,No,6,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,24.6,145.23,No
+HRK-0407,Male,1,Yes,Yes,3,No,No phone service,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),53.88,165.67,No
+HRK-0408,Male,0,No,No,9,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,92.47,797.69,Yes
+HRK-0409,Female,0,Yes,No,21,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,No,Electronic check,85.83,1839.11,Yes
+HRK-0410,Female,0,No,No,3,Yes,No,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,63.97,197.63,No
+HRK-0411,Female,0,Yes,No,4,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,22.0,89.84,No
+HRK-0412,Female,0,No,Yes,5,Yes,No,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,89.29,458.88,No
+HRK-0413,Female,0,No,Yes,6,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,90.9,526.05,Yes
+HRK-0414,Male,0,Yes,No,17,Yes,No,DSL,Yes,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),62.56,1052.09,No
+HRK-0415,Female,1,No,Yes,17,Yes,Yes,DSL,No,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,63.89,1068.18,No
+HRK-0416,Male,1,No,No,5,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,One year,Yes,Electronic check,84.7,438.47,Yes
+HRK-0417,Male,0,No,No,18,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,24.25,427.49,No
+HRK-0418,Female,1,No,No,5,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),99.27,502.18,No
+HRK-0419,Female,0,No,No,17,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),90.24,1608.98,Yes
+HRK-0420,Male,0,No,Yes,5,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,25.58,127.66,No
+HRK-0421,Female,0,Yes,No,11,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),81.14,902.82,Yes
+HRK-0422,Male,0,No,Yes,5,Yes,Yes,DSL,No,No,No,No,Yes,Yes,One year,No,Bank transfer (automatic),69.75,348.84,No
+HRK-0423,Female,0,Yes,Yes,11,No,No phone service,DSL,No,Yes,No,Yes,No,No,One year,Yes,Mailed check,35.89,411.97,No
+HRK-0424,Female,0,No,Yes,2,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,Two year,Yes,Mailed check,84.53,173.14,Yes
+HRK-0425,Female,0,No,No,5,Yes,Yes,DSL,No,No,No,No,No,Yes,Month-to-month,No,Electronic check,60.0,299.16,Yes
+HRK-0426,Male,1,No,No,3,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,21.94,64.57,Yes
+HRK-0427,Female,0,No,No,24,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),69.82,1647.17,No
+HRK-0428,Female,0,No,No,1,Yes,No,DSL,No,No,Yes,No,No,Yes,Month-to-month,No,Electronic check,61.13,61.13,Yes
+HRK-0429,Female,0,Yes,No,22,No,No phone service,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),45.81,1045.86,No
+HRK-0430,Male,0,No,No,1,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,82.82,82.82,Yes
+HRK-0431,Male,0,No,No,18,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,98.24,1808.07,Yes
+HRK-0432,Female,1,No,No,9,Yes,Yes,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check,72.76,653.98,Yes
+HRK-0433,Male,1,No,No,19,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),23.81,432.62,Yes
+HRK-0434,Male,0,Yes,No,16,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,83.5,1363.99,Yes
+HRK-0435,Female,0,Yes,No,52,Yes,Yes,DSL,No,No,No,No,No,Yes,Month-to-month,No,Credit card (automatic),61.48,3273.65,Yes
+HRK-0436,Male,0,Yes,No,19,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),90.48,1776.89,Yes
+HRK-0437,Female,0,No,No,2,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,42.5,83.54,Yes
+HRK-0438,Female,0,No,No,18,Yes,No,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,65.87,1227.32,Yes
+HRK-0439,Female,1,No,Yes,4,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,22.81,92.06,No
+HRK-0440,Female,0,Yes,No,6,Yes,No,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,No,Mailed check,90.24,552.44,Yes
+HRK-0441,Male,0,No,No,1,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),96.29,96.29,Yes
+HRK-0442,Female,1,No,No,2,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Two year,Yes,Electronic check,86.27,165.28,Yes
+HRK-0443,Male,1,Yes,No,40,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),97.33,3766.23,Yes
+HRK-0444,Male,1,No,Yes,39,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic),74.61,2929.71,No
+HRK-0445,Female,0,No,No,4,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),78.63,322.34,Yes
+HRK-0446,Female,0,No,No,26,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,One year,Yes,Electronic check,92.86,2348.72,Yes
+HRK-0447,Female,1,No,No,5,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,103.13,496.42,Yes
+HRK-0448,Female,1,Yes,No,2,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,No,Electronic check,96.53,190.43,Yes
+HRK-0449,Male,1,No,No,2,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),105.0,203.83,No
+HRK-0450,Female,1,No,No,31,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,83.1,2520.0,Yes
+HRK-0451,Female,0,Yes,No,2,Yes,No,DSL,No,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,61.14,122.56,No
+HRK-0452,Male,1,No,No,11,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,No,Electronic check,100.74,1135.59,Yes
+HRK-0453,Male,0,Yes,No,2,Yes,No,DSL,Yes,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,57.99,115.38,Yes
+HRK-0454,Female,0,No,Yes,5,Yes,Yes,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Mailed check,55.65,282.46,Yes
+HRK-0455,Male,1,Yes,No,4,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,101.9,395.28,No
+HRK-0456,Male,0,No,No,2,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,Yes,Mailed check,106.37,217.3,No
+HRK-0457,Female,1,No,No,2,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,No,Two year,Yes,Electronic check,95.89,184.81,Yes
+HRK-0458,Female,0,No,Yes,26,Yes,Yes,DSL,No,No,No,Yes,No,No,One year,Yes,Mailed check,55.67,1398.18,No
+HRK-0459,Female,1,No,No,20,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,93.65,1856.34,Yes
+HRK-0460,Female,0,Yes,Yes,1,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,71.32,74.48,No
+HRK-0461,Female,0,No,Yes,7,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,One year,Yes,Electronic check,94.66,637.35,Yes
+HRK-0462,Female,0,Yes,No,1,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,73.34,73.34,Yes
+HRK-0463,Male,0,No,No,13,Yes,No,Fiber optic,No,No,No,Yes,No,No,One year,Yes,Mailed check,75.33,952.49,No
+HRK-0464,Female,1,Yes,No,25,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic),94.89,2379.42,Yes
+HRK-0465,Male,0,No,No,5,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Mailed check,106.6,506.47,Yes
+HRK-0466,Male,0,Yes,No,6,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,85.19,507.08,Yes
+HRK-0467,Female,1,No,Yes,14,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,Two year,Yes,Electronic check,97.86,1414.47,Yes
+HRK-0468,Male,0,Yes,No,4,Yes,No,DSL,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,69.15,287.09,Yes
+HRK-0469,Male,1,Yes,Yes,4,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),102.68,403.34,Yes
+HRK-0470,Female,0,No,No,12,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,One year,No,Electronic check,86.21,1012.66,No
+HRK-0471,Male,0,Yes,No,1,Yes,No,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,64.06,64.06,Yes
+HRK-0472,Female,0,Yes,No,2,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,One year,Yes,Electronic check,88.85,173.79,Yes
+HRK-0473,Female,0,Yes,Yes,14,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,One year,No,Bank transfer (automatic),102.02,1400.88,No
+HRK-0474,Female,0,No,No,4,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),95.11,374.95,Yes
+HRK-0475,Male,0,No,Yes,3,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Two year,No,Bank transfer (automatic),92.62,282.15,No
+HRK-0476,Male,0,No,Yes,4,No,No phone service,DSL,No,Yes,No,No,Yes,Yes,One year,Yes,Electronic check,51.52,199.61,Yes
+HRK-0477,Male,0,Yes,Yes,3,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,One year,Yes,Mailed check,95.22,292.29,Yes
+HRK-0478,Male,0,No,No,47,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,98.97,4617.9,Yes
+HRK-0479,Female,0,Yes,Yes,10,No,No phone service,DSL,No,No,No,No,No,Yes,One year,Yes,Electronic check,35.42,347.45,No
+HRK-0480,Female,0,Yes,Yes,5,Yes,Yes,DSL,Yes,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),61.81,322.89,No
+HRK-0481,Female,0,No,No,6,Yes,No,DSL,Yes,No,No,No,Yes,No,One year,Yes,Bank transfer (automatic),59.06,363.72,No
+HRK-0482,Female,0,No,No,3,Yes,No,DSL,No,No,No,No,Yes,Yes,Two year,Yes,Electronic check,65.99,205.25,No
+HRK-0483,Male,0,No,No,57,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,70.44,4125.04,No
+HRK-0484,Male,0,No,Yes,1,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,No,Electronic check,97.95,97.95,Yes
+HRK-0485,Male,0,Yes,No,37,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,No,Electronic check,86.62,3306.29,Yes
+HRK-0486,Male,0,No,No,6,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),89.21,515.45,No
+HRK-0487,Male,0,Yes,Yes,2,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),85.15,175.94,Yes
+HRK-0488,Female,0,No,Yes,31,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,95.01,3048.48,Yes
+HRK-0489,Female,0,No,No,3,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,70.65,214.93,Yes
+HRK-0490,Female,0,No,No,3,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,89.7,256.23,Yes
+HRK-0491,Female,0,Yes,No,20,No,No phone service,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,52.93,1010.76,No
+HRK-0492,Female,0,Yes,Yes,3,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,No,Mailed check,87.1,269.62,Yes
+HRK-0493,Male,0,Yes,No,6,Yes,No,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,75.3,462.76,No
+HRK-0494,Female,0,No,No,1,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,105.83,106.98,Yes
+HRK-0495,Female,0,No,No,3,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,No,Electronic check,94.75,273.6,No
+HRK-0496,Male,0,No,No,13,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,95.77,1204.77,Yes
+HRK-0497,Female,0,No,No,3,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,89.23,266.06,Yes
+HRK-0498,Male,0,No,No,3,No,No phone service,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),50.1,156.21,Yes
+HRK-0499,Male,0,Yes,No,23,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,98.55,2156.33,Yes
+HRK-0500,Female,0,No,No,3,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),19.34,57.4,Yes

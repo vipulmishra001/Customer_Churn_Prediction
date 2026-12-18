@@ -1,0 +1,21 @@
+# Presentations (excluded per project instructions)
+*.ppt
+*.pptx
+~$*.ppt*
+
+# Python cache & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db

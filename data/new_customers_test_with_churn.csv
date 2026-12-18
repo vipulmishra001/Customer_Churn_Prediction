@@ -1,0 +1,101 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+SYN-0001,Male,0,Yes,No,2,Yes,Yes,DSL,Yes,No,No,No,No,No,Month-to-month,No,Electronic check,56.21,109.92,Yes
+SYN-0002,Male,0,No,Yes,30,Yes,No,DSL,Yes,Yes,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),66.51,2075.2,No
+SYN-0003,Female,0,Yes,No,8,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,49.03,372.7,No
+SYN-0004,Male,0,No,Yes,60,Yes,Yes,DSL,Yes,No,Yes,No,No,No,Two year,No,Electronic check,64.96,3711.93,No
+SYN-0005,Male,0,No,Yes,2,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,72.29,148.74,Yes
+SYN-0006,Female,0,No,Yes,35,Yes,No,DSL,No,Yes,No,No,No,Yes,One year,No,Mailed check,60.44,2036.78,No
+SYN-0007,Female,0,No,Yes,13,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,One year,No,Bank transfer (automatic),88.06,1189.37,Yes
+SYN-0008,Female,0,No,No,35,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,No,Mailed check,113.42,3865.99,No
+SYN-0009,Female,0,Yes,Yes,51,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,26.63,1294.36,No
+SYN-0010,Male,0,Yes,No,59,Yes,No,Fiber optic,No,Yes,No,No,No,No,Two year,Yes,Bank transfer (automatic),79.23,4478.06,No
+SYN-0011,Female,0,No,No,23,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,One year,No,Credit card (automatic),86.74,1937.59,No
+SYN-0012,Female,0,No,Yes,10,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,26.73,267.11,No
+SYN-0013,Male,0,Yes,No,61,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Two year,Yes,Mailed check,89.59,5708.83,No
+SYN-0014,Female,0,Yes,No,2,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,95.58,188.38,No
+SYN-0015,Female,0,No,No,11,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,No,Electronic check,81.81,855.84,Yes
+SYN-0016,Male,0,No,Yes,2,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,79.7,157.06,No
+SYN-0017,Female,0,No,Yes,2,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,90.99,183.19,Yes
+SYN-0018,Male,0,Yes,No,28,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,Yes,Two year,Yes,Bank transfer (automatic),91.1,2503.66,No
+SYN-0019,Female,0,Yes,No,10,Yes,Yes,DSL,No,No,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),59.61,597.84,Yes
+SYN-0020,Male,0,Yes,No,1,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,95.98,95.98,Yes
+SYN-0021,Male,1,Yes,No,4,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),90.56,376.43,Yes
+SYN-0022,Male,0,Yes,No,20,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),91.92,1798.6,No
+SYN-0023,Male,0,Yes,Yes,7,Yes,No,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check,78.96,567.15,Yes
+SYN-0024,Male,0,Yes,No,14,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,One year,No,Electronic check,99.4,1431.33,Yes
+SYN-0025,Male,0,No,No,58,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),31.52,1912.85,No
+SYN-0026,Male,0,Yes,Yes,53,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),24.55,1266.13,No
+SYN-0027,Female,0,Yes,No,5,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,80.86,387.13,No
+SYN-0028,Male,0,No,Yes,12,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),18.5,213.28,No
+SYN-0029,Female,0,No,No,4,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,87.15,338.68,Yes
+SYN-0030,Male,0,No,No,4,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),85.78,335.67,No
+SYN-0031,Female,1,Yes,No,66,Yes,Yes,DSL,No,No,No,No,Yes,No,Month-to-month,No,Electronic check,57.03,3767.44,No
+SYN-0032,Female,0,Yes,No,43,Yes,Yes,DSL,Yes,No,Yes,Yes,No,Yes,Two year,Yes,Credit card (automatic),77.21,3377.08,No
+SYN-0033,Female,1,No,No,8,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,100.66,785.87,Yes
+SYN-0034,Female,0,No,Yes,5,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,24.91,124.64,No
+SYN-0035,Female,0,No,Yes,41,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),27.45,1120.25,No
+SYN-0036,Female,0,No,No,55,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,One year,Yes,Credit card (automatic),80.81,4538.21,No
+SYN-0037,Male,0,No,No,2,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),20.23,41.77,No
+SYN-0038,Female,0,No,Yes,60,No,No phone service,DSL,No,No,No,No,Yes,No,Two year,Yes,Mailed check,35.44,2222.58,No
+SYN-0039,Male,0,No,No,11,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,No,Bank transfer (automatic),86.38,960.36,No
+SYN-0040,Female,0,No,No,49,Yes,No,DSL,No,Yes,Yes,No,No,Yes,Two year,Yes,Mailed check,59.64,2927.55,No
+SYN-0041,Male,1,Yes,No,1,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,80.67,84.67,Yes
+SYN-0042,Male,1,No,No,40,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,One year,No,Mailed check,98.43,3775.28,No
+SYN-0043,Male,1,Yes,No,61,Yes,No,Fiber optic,Yes,Yes,No,No,No,No,Two year,No,Credit card (automatic),78.44,4848.12,No
+SYN-0044,Male,0,No,Yes,30,Yes,No,DSL,Yes,No,No,No,No,No,Two year,No,Bank transfer (automatic),48.23,1454.59,No
+SYN-0045,Female,1,No,Yes,40,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),96.2,3805.42,Yes
+SYN-0046,Male,0,No,No,58,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,One year,Yes,Credit card (automatic),89.49,5323.94,Yes
+SYN-0047,Female,0,No,No,7,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,No,One year,Yes,Bank transfer (automatic),88.58,600.99,No
+SYN-0048,Female,0,Yes,No,4,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,86.08,338.9,Yes
+SYN-0049,Female,0,Yes,No,63,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,85.34,5225.68,Yes
+SYN-0050,Female,0,No,No,6,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),52.67,320.83,No
+SYN-0051,Female,1,Yes,No,3,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,82.87,245.85,Yes
+SYN-0052,Male,0,No,No,53,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),22.57,1177.55,No
+SYN-0053,Female,0,No,Yes,59,Yes,No,DSL,Yes,Yes,No,No,No,Yes,One year,Yes,Electronic check,61.2,3487.84,No
+SYN-0054,Female,0,Yes,No,21,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,19.81,414.1,Yes
+SYN-0055,Male,1,No,No,1,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,81.24,85.06,Yes
+SYN-0056,Male,0,No,No,22,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,67.67,1535.99,Yes
+SYN-0057,Male,0,No,Yes,21,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),24.41,523.86,No
+SYN-0058,Female,1,Yes,No,25,Yes,No,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),67.17,1640.47,No
+SYN-0059,Male,0,No,No,1,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,89.81,89.81,Yes
+SYN-0060,Male,1,No,Yes,1,Yes,Yes,Fiber optic,No,No,Yes,No,No,No,One year,Yes,Credit card (automatic),82.17,84.93,Yes
+SYN-0061,Male,0,No,Yes,49,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,One year,Yes,Electronic check,103.55,5125.42,No
+SYN-0062,Male,0,No,No,4,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),85.43,346.54,Yes
+SYN-0063,Female,0,Yes,No,51,Yes,No,Fiber optic,Yes,Yes,No,No,No,Yes,Two year,No,Electronic check,86.78,4243.92,No
+SYN-0064,Male,0,No,No,71,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Two year,No,Electronic check,82.31,5960.36,No
+SYN-0065,Female,0,No,No,26,No,No phone service,DSL,No,Yes,Yes,No,Yes,No,One year,Yes,Electronic check,43.81,1084.02,Yes
+SYN-0066,Male,0,No,Yes,45,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Credit card (automatic),93.15,4201.54,No
+SYN-0067,Female,1,No,No,2,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,88.51,170.03,Yes
+SYN-0068,Male,0,No,No,5,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,90.77,471.35,Yes
+SYN-0069,Male,1,No,No,23,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),29.26,650.87,No
+SYN-0070,Male,0,No,Yes,26,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),20.96,544.34,No
+SYN-0071,Female,0,No,Yes,57,Yes,No,DSL,Yes,No,No,No,No,Yes,Two year,Yes,Electronic check,63.16,3710.78,No
+SYN-0072,Female,0,No,Yes,4,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,91.02,369.26,Yes
+SYN-0073,Male,0,No,No,5,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),86.72,452.97,No
+SYN-0074,Male,1,No,No,4,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,92.85,359.15,Yes
+SYN-0075,Male,1,Yes,No,8,No,No phone service,DSL,No,Yes,No,No,Yes,No,Month-to-month,No,Credit card (automatic),38.8,301.67,No
+SYN-0076,Male,0,Yes,Yes,6,Yes,Yes,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,78.36,458.65,No
+SYN-0077,Female,0,No,No,25,Yes,No,DSL,No,Yes,Yes,No,Yes,No,One year,No,Mailed check,65.05,1600.45,No
+SYN-0078,Female,0,Yes,Yes,8,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,90.71,753.57,Yes
+SYN-0079,Female,0,No,No,19,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Electronic check,86.87,1674.31,No
+SYN-0080,Female,0,No,Yes,2,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),81.62,169.69,Yes
+SYN-0081,Female,0,Yes,Yes,4,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,99.77,405.42,Yes
+SYN-0082,Female,0,No,No,47,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No,One year,Yes,Credit card (automatic),95.53,4624.39,Yes
+SYN-0083,Female,0,No,Yes,12,Yes,Yes,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),59.77,712.12,Yes
+SYN-0084,Female,1,No,No,50,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Two year,Yes,Bank transfer (automatic),102.02,5260.29,No
+SYN-0085,Male,0,No,Yes,4,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,88.21,346.68,Yes
+SYN-0086,Female,1,No,No,13,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),18.5,233.63,No
+SYN-0087,Male,0,No,No,2,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,94.3,182.48,Yes
+SYN-0088,Female,0,Yes,No,21,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,24.68,496.78,No
+SYN-0089,Male,0,Yes,Yes,18,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),95.09,1786.22,Yes
+SYN-0090,Male,0,Yes,No,34,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),22.79,760.63,No
+SYN-0091,Female,0,Yes,No,4,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,85.52,358.06,Yes
+SYN-0092,Male,0,No,No,36,No,No phone service,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,No,Credit card (automatic),42.59,1494.79,No
+SYN-0093,Female,0,Yes,No,19,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),99.32,1978.59,Yes
+SYN-0094,Male,0,Yes,Yes,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,21.54,1571.21,No
+SYN-0095,Male,0,Yes,Yes,19,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,Two year,No,Mailed check,88.72,1691.72,No
+SYN-0096,Male,0,Yes,No,9,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,93.64,824.3,Yes
+SYN-0097,Male,0,No,Yes,3,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,22.91,66.03,No
+SYN-0098,Female,0,Yes,Yes,38,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,71.16,2684.77,No
+SYN-0099,Female,0,No,Yes,66,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,Two year,No,Bank transfer (automatic),88.7,5812.84,No
+SYN-0100,Female,1,Yes,No,70,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,27.86,1879.22,No

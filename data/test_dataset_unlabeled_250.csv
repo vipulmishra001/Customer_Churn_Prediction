@@ -1,0 +1,251 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges
+UNL-0001,Female,0,Yes,No,3,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check,85.55,257.45
+UNL-0002,Female,0,Yes,Yes,12,Yes,No,Fiber optic,No,No,No,No,No,Yes,One year,No,Bank transfer (automatic),79.24,927.14
+UNL-0003,Male,1,Yes,Yes,8,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,23.85,198.56
+UNL-0004,Female,0,Yes,No,5,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,97.04,498.83
+UNL-0005,Male,0,Yes,Yes,51,Yes,No,DSL,Yes,No,No,Yes,No,No,Two year,No,Bank transfer (automatic),51.98,2734.2
+UNL-0006,Male,0,Yes,Yes,72,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,Two year,Yes,Credit card (automatic),89.97,6161.23
+UNL-0007,Male,0,Yes,Yes,5,Yes,No,DSL,No,No,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic),61.55,301.75
+UNL-0008,Male,0,No,No,19,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,107.93,1967.53
+UNL-0009,Female,0,Yes,No,56,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,Yes,Two year,Yes,Electronic check,104.65,5580.6
+UNL-0010,Male,1,No,No,28,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),102.68,2871.35
+UNL-0011,Female,0,Yes,Yes,11,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Two year,No,Credit card (automatic),96.32,1032.76
+UNL-0012,Female,1,Yes,No,2,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,23.19,47.61
+UNL-0013,Female,0,Yes,Yes,9,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Mailed check,87.68,775.96
+UNL-0014,Female,0,Yes,No,60,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),18.5,1072.75
+UNL-0015,Female,0,No,No,1,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),87.97,87.97
+UNL-0016,Male,1,No,No,40,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),105.78,4100.18
+UNL-0017,Female,0,No,No,33,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,No,Mailed check,88.61,3069.37
+UNL-0018,Female,0,No,No,4,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),91.92,373.06
+UNL-0019,Female,1,Yes,No,25,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,23.93,585.97
+UNL-0020,Female,0,Yes,No,68,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,Two year,Yes,Mailed check,86.75,6010.05
+UNL-0021,Female,0,Yes,No,57,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,25.41,1498.91
+UNL-0022,Female,0,Yes,No,6,Yes,Yes,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check,60.05,376.26
+UNL-0023,Female,0,No,No,50,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check,84.45,4082.27
+UNL-0024,Female,0,No,Yes,35,Yes,Yes,DSL,No,No,No,Yes,No,Yes,Month-to-month,No,Electronic check,65.83,2283.16
+UNL-0025,Female,1,Yes,No,7,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,19.26,132.68
+UNL-0026,Female,0,Yes,Yes,5,Yes,No,Fiber optic,No,Yes,No,No,No,No,Two year,Yes,Bank transfer (automatic),74.07,361.55
+UNL-0027,Male,0,Yes,Yes,55,Yes,No,Fiber optic,No,No,No,No,No,No,One year,No,Mailed check,68.82,3604.96
+UNL-0028,Female,0,No,No,43,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,One year,Yes,Mailed check,83.54,3664.3
+UNL-0029,Female,0,Yes,No,60,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,One year,No,Bank transfer (automatic),85.9,4995.09
+UNL-0030,Male,0,No,No,10,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Mailed check,71.22,746.53
+UNL-0031,Male,0,Yes,No,71,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),25.46,1883.88
+UNL-0032,Female,1,No,No,72,Yes,Yes,DSL,No,No,Yes,Yes,No,Yes,Two year,No,Electronic check,70.16,4821.22
+UNL-0033,Male,0,No,No,70,No,No phone service,DSL,Yes,Yes,No,No,Yes,No,Two year,No,Electronic check,44.67,3163.92
+UNL-0034,Female,0,No,No,50,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),24.16,1224.32
+UNL-0035,Male,1,No,No,56,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),84.14,4811.08
+UNL-0036,Female,0,No,No,54,Yes,No,Fiber optic,No,Yes,No,No,No,No,Two year,No,Electronic check,76.41,4277.27
+UNL-0037,Male,0,Yes,No,7,Yes,Yes,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),79.95,566.35
+UNL-0038,Male,0,Yes,Yes,4,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,23.31,89.16
+UNL-0039,Male,0,No,No,22,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,22.31,485.21
+UNL-0040,Male,0,No,No,29,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),97.82,2809.51
+UNL-0041,Female,1,No,No,46,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,One year,Yes,Credit card (automatic),87.42,4075.54
+UNL-0042,Female,0,No,No,2,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,19.78,40.98
+UNL-0043,Female,0,No,No,2,Yes,No,DSL,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,75.88,158.37
+UNL-0044,Female,0,No,No,48,No,No phone service,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,58.15,2761.58
+UNL-0045,Male,0,No,No,5,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),47.03,227.43
+UNL-0046,Male,0,No,No,10,No,No phone service,DSL,No,No,No,No,Yes,Yes,Two year,Yes,Mailed check,43.06,415.65
+UNL-0047,Male,0,No,No,2,No,No phone service,DSL,No,No,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),34.96,72.75
+UNL-0048,Female,0,No,Yes,4,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,No,Electronic check,50.56,192.96
+UNL-0049,Female,1,Yes,No,19,Yes,No,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),61.14,1108.72
+UNL-0050,Female,0,Yes,No,13,No,No phone service,DSL,Yes,No,No,No,Yes,Yes,One year,No,Credit card (automatic),50.61,646.19
+UNL-0051,Female,0,No,No,35,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,24.36,846.44
+UNL-0052,Female,1,Yes,Yes,11,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Credit card (automatic),51.25,580.08
+UNL-0053,Female,0,No,Yes,1,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),72.22,74.24
+UNL-0054,Female,0,Yes,No,7,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,84.33,579.12
+UNL-0055,Female,0,Yes,No,1,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,No,Mailed check,85.15,85.15
+UNL-0056,Male,0,Yes,No,2,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,79.85,163.82
+UNL-0057,Male,0,Yes,Yes,53,Yes,No,DSL,No,Yes,No,Yes,Yes,Yes,Two year,No,Credit card (automatic),79.39,4002.18
+UNL-0058,Male,0,Yes,No,2,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,85.23,173.38
+UNL-0059,Male,0,Yes,No,9,No,No phone service,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),54.16,473.69
+UNL-0060,Male,0,No,No,11,Yes,No,DSL,No,No,No,Yes,No,Yes,One year,No,Bank transfer (automatic),59.59,643.2
+UNL-0061,Female,0,No,No,12,Yes,Yes,DSL,Yes,No,Yes,No,No,Yes,One year,Yes,Credit card (automatic),67.85,816.08
+UNL-0062,Male,1,Yes,No,60,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,No,One year,Yes,Bank transfer (automatic),74.55,4504.21
+UNL-0063,Female,0,No,No,10,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,23.6,242.38
+UNL-0064,Female,0,Yes,No,10,No,No phone service,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,44.43,441.91
+UNL-0065,Male,0,Yes,No,2,Yes,No,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Mailed check,65.77,127.33
+UNL-0066,Female,0,No,Yes,47,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,One year,No,Electronic check,83.19,3894.77
+UNL-0067,Female,0,Yes,No,48,Yes,No,Fiber optic,No,No,Yes,No,No,No,One year,Yes,Electronic check,77.77,3787.61
+UNL-0068,Male,0,No,Yes,37,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),19.88,749.5
+UNL-0069,Female,0,Yes,Yes,45,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,One year,Yes,Mailed check,81.56,3809.45
+UNL-0070,Female,0,No,No,1,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,92.71,95.47
+UNL-0071,Female,0,Yes,Yes,47,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,No,Mailed check,109.95,5111.65
+UNL-0072,Male,0,No,Yes,71,Yes,No,DSL,Yes,No,No,Yes,No,Yes,Two year,Yes,Mailed check,66.79,4894.25
+UNL-0073,Female,0,Yes,Yes,51,Yes,No,Fiber optic,No,No,No,Yes,No,No,Two year,No,Credit card (automatic),74.17,3644.8
+UNL-0074,Female,1,No,No,49,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Two year,No,Credit card (automatic),88.75,4506.56
+UNL-0075,Male,0,Yes,No,61,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Two year,Yes,Credit card (automatic),88.05,5503.82
+UNL-0076,Male,0,No,Yes,13,Yes,No,DSL,No,No,Yes,No,No,Yes,One year,No,Mailed check,59.6,787.99
+UNL-0077,Male,0,No,Yes,20,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),27.71,570.43
+UNL-0078,Male,0,Yes,Yes,70,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),18.5,1245.44
+UNL-0079,Female,1,Yes,No,33,Yes,No,Fiber optic,Yes,No,No,Yes,No,No,One year,Yes,Credit card (automatic),81.1,2563.04
+UNL-0080,Male,0,No,Yes,60,Yes,No,DSL,No,No,No,No,No,No,Two year,Yes,Bank transfer (automatic),46.51,2656.67
+UNL-0081,Female,0,No,Yes,13,No,No phone service,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,27.47,374.6
+UNL-0082,Female,1,No,Yes,5,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,24.31,121.01
+UNL-0083,Female,0,Yes,No,45,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,No,Electronic check,81.69,3695.91
+UNL-0084,Female,0,Yes,No,24,No,No phone service,DSL,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),59.7,1458.06
+UNL-0085,Female,1,Yes,No,36,No,No phone service,DSL,Yes,Yes,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic),48.99,1833.58
+UNL-0086,Female,0,Yes,No,2,Yes,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Mailed check,73.66,154.28
+UNL-0087,Male,0,Yes,No,52,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),23.69,1279.43
+UNL-0088,Male,0,No,No,6,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,51.85,316.07
+UNL-0089,Male,0,No,No,28,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),23.92,655.26
+UNL-0090,Male,0,No,No,52,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),21.45,1078.77
+UNL-0091,Female,0,Yes,No,31,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),18.5,572.28
+UNL-0092,Male,0,Yes,Yes,34,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,One year,Yes,Electronic check,99.93,3354.45
+UNL-0093,Male,0,Yes,Yes,8,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),29.24,222.52
+UNL-0094,Male,0,No,No,14,Yes,No,DSL,Yes,No,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),72.68,1000.87
+UNL-0095,Female,0,Yes,No,4,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),99.21,401.23
+UNL-0096,Male,0,Yes,Yes,7,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),79.66,576.56
+UNL-0097,Female,1,No,No,1,Yes,Yes,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,59.41,59.41
+UNL-0098,Female,0,Yes,No,2,Yes,Yes,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),63.94,132.31
+UNL-0099,Female,0,Yes,Yes,69,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,18.5,1235.32
+UNL-0100,Male,0,No,No,9,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,No,Mailed check,84.72,768.15
+UNL-0101,Female,0,No,Yes,36,Yes,No,Fiber optic,No,No,No,Yes,No,No,Two year,Yes,Bank transfer (automatic),75.51,2702.14
+UNL-0102,Male,0,No,No,27,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),26.13,715.81
+UNL-0103,Female,1,Yes,Yes,7,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,74.09,512.29
+UNL-0104,Male,0,Yes,No,68,No,No phone service,DSL,No,No,No,No,Yes,Yes,Two year,No,Bank transfer (automatic),47.96,3366.93
+UNL-0105,Male,0,Yes,Yes,68,Yes,No,DSL,Yes,No,No,No,No,Yes,Two year,Yes,Credit card (automatic),59.89,4258.8
+UNL-0106,Female,0,Yes,No,57,Yes,Yes,DSL,Yes,No,No,No,No,No,Two year,No,Credit card (automatic),58.07,3422.89
+UNL-0107,Female,0,Yes,Yes,60,Yes,No,DSL,Yes,No,No,No,No,Yes,Two year,No,Bank transfer (automatic),59.67,3721.71
+UNL-0108,Male,0,Yes,No,54,Yes,No,DSL,Yes,No,No,Yes,No,No,One year,No,Mailed check,57.28,3052.69
+UNL-0109,Female,1,Yes,No,61,Yes,No,DSL,No,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,62.34,3639.11
+UNL-0110,Male,0,Yes,No,54,Yes,No,Fiber optic,No,Yes,No,No,No,No,Two year,No,Electronic check,73.11,3837.64
+UNL-0111,Male,1,No,No,57,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Two year,Yes,Electronic check,83.8,4922.24
+UNL-0112,Female,0,Yes,No,6,Yes,Yes,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,59.81,375.27
+UNL-0113,Female,0,No,No,7,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,No,Credit card (automatic),85.04,597.71
+UNL-0114,Female,0,No,No,7,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,83.09,608.63
+UNL-0115,Female,0,Yes,No,9,Yes,Yes,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,81.19,719.18
+UNL-0116,Male,0,No,No,14,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),18.5,262.99
+UNL-0117,Male,0,No,Yes,4,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,18.5,70.99
+UNL-0118,Female,0,No,No,53,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Two year,Yes,Credit card (automatic),84.89,4324.07
+UNL-0119,Female,1,No,No,72,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,Two year,No,Electronic check,74.7,5524.14
+UNL-0120,Female,0,No,No,44,Yes,No,DSL,No,No,Yes,No,Yes,No,One year,Yes,Electronic check,59.57,2570.16
+UNL-0121,Male,0,No,Yes,2,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,99.67,205.2
+UNL-0122,Female,1,Yes,No,69,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),79.41,5744.01
+UNL-0123,Female,0,No,No,2,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),22.21,43.93
+UNL-0124,Female,1,Yes,Yes,7,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic),91.61,610.83
+UNL-0125,Female,0,Yes,No,19,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,73.53,1377.38
+UNL-0126,Male,0,Yes,No,7,No,No phone service,DSL,No,Yes,No,No,No,No,Month-to-month,No,Bank transfer (automatic),35.96,241.72
+UNL-0127,Male,0,Yes,No,13,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,24.73,323.09
+UNL-0128,Female,0,Yes,No,72,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,One year,Yes,Mailed check,94.75,7093.77
+UNL-0129,Female,0,No,Yes,10,Yes,No,DSL,No,No,Yes,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),65.22,622.41
+UNL-0130,Male,1,No,Yes,11,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,No,Mailed check,91.4,987.53
+UNL-0131,Female,1,Yes,No,32,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),22.55,734.34
+UNL-0132,Male,0,No,No,26,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),100.5,2701.06
+UNL-0133,Female,0,No,No,48,No,No phone service,DSL,No,No,No,No,No,No,Two year,Yes,Bank transfer (automatic),24.44,1146.62
+UNL-0134,Male,1,Yes,No,33,Yes,No,Fiber optic,Yes,No,No,No,No,No,One year,Yes,Electronic check,71.95,2489.38
+UNL-0135,Female,0,Yes,No,56,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Two year,Yes,Electronic check,99.84,5369.96
+UNL-0136,Female,0,Yes,No,11,No,No phone service,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),32.8,364.56
+UNL-0137,Male,0,No,No,33,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,95.14,3218.95
+UNL-0138,Female,0,Yes,No,26,Yes,No,DSL,Yes,No,No,No,No,Yes,One year,Yes,Electronic check,57.98,1458.14
+UNL-0139,Female,0,Yes,No,58,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,18.56,1026.82
+UNL-0140,Male,1,No,Yes,55,No,No phone service,DSL,Yes,No,Yes,No,No,No,Month-to-month,No,Electronic check,34.67,1962.01
+UNL-0141,Male,0,Yes,No,54,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Electronic check,101.93,5352.89
+UNL-0142,Female,0,No,No,49,Yes,No,DSL,Yes,No,No,No,Yes,Yes,Two year,Yes,Credit card (automatic),69.25,3336.95
+UNL-0143,Male,0,No,No,62,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,No,Mailed check,90.99,5520.32
+UNL-0144,Female,0,No,No,34,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),23.37,756.97
+UNL-0145,Male,1,No,No,70,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,No,Mailed check,96.52,6659.88
+UNL-0146,Female,0,No,No,11,Yes,No,DSL,Yes,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,54.31,605.3
+UNL-0147,Female,0,Yes,No,42,Yes,Yes,DSL,Yes,No,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),58.56,2372.94
+UNL-0148,Male,0,No,No,40,Yes,No,DSL,Yes,Yes,No,Yes,Yes,No,One year,Yes,Mailed check,69.52,2901.9
+UNL-0149,Female,0,No,No,71,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,26.76,1843.91
+UNL-0150,Female,0,Yes,No,64,Yes,Yes,DSL,Yes,Yes,No,No,No,Yes,One year,Yes,Credit card (automatic),73.1,4613.55
+UNL-0151,Male,0,Yes,Yes,6,Yes,Yes,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),82.91,521.43
+UNL-0152,Female,0,Yes,No,1,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),18.5,18.5
+UNL-0153,Male,0,No,No,22,No,No phone service,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),52.48,1206.5
+UNL-0154,Female,0,No,Yes,65,Yes,No,Fiber optic,No,No,No,No,No,No,Two year,No,Mailed check,67.63,4363.13
+UNL-0155,Female,0,No,No,68,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,19.96,1378.69
+UNL-0156,Male,0,No,No,10,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,One year,Yes,Credit card (automatic),95.42,967.22
+UNL-0157,Male,0,No,No,65,Yes,No,DSL,No,No,Yes,Yes,No,No,One year,No,Bank transfer (automatic),53.66,3571.84
+UNL-0158,Male,0,Yes,No,6,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,One year,No,Electronic check,90.49,555.43
+UNL-0159,Female,0,Yes,Yes,29,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,19.6,585.42
+UNL-0160,Female,0,Yes,No,35,No,No phone service,DSL,Yes,Yes,Yes,No,No,Yes,One year,Yes,Credit card (automatic),50.34,1766.46
+UNL-0161,Female,0,No,Yes,66,No,No phone service,DSL,No,No,Yes,Yes,No,No,Two year,Yes,Credit card (automatic),35.68,2321.39
+UNL-0162,Female,0,Yes,Yes,61,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),27.03,1699.87
+UNL-0163,Male,0,Yes,No,39,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Two year,Yes,Mailed check,81.62,3028.58
+UNL-0164,Male,0,No,Yes,9,Yes,No,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,No,Mailed check,78.03,695.29
+UNL-0165,Male,1,Yes,No,55,Yes,No,DSL,No,No,Yes,No,Yes,No,Two year,No,Mailed check,61.66,3387.11
+UNL-0166,Male,1,Yes,No,51,Yes,No,DSL,No,No,Yes,No,No,Yes,Two year,No,Electronic check,65.86,3485.71
+UNL-0167,Male,0,Yes,No,33,Yes,No,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,63.45,2033.48
+UNL-0168,Male,0,Yes,No,64,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Two year,Yes,Bank transfer (automatic),87.13,5626.37
+UNL-0169,Male,0,No,No,49,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,21.72,1019.98
+UNL-0170,Male,0,No,Yes,39,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,86.56,3492.23
+UNL-0171,Female,0,Yes,Yes,12,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),24.81,304.74
+UNL-0172,Female,0,Yes,Yes,57,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),25.93,1406.96
+UNL-0173,Male,0,No,No,55,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,18.5,996.39
+UNL-0174,Male,1,Yes,No,8,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,21.39,167.68
+UNL-0175,Female,0,No,No,30,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,One year,Yes,Mailed check,77.69,2350.76
+UNL-0176,Female,0,Yes,Yes,30,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,No,Electronic check,89.92,2789.3
+UNL-0177,Male,0,No,Yes,40,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),106.13,4286.17
+UNL-0178,Male,0,No,No,3,Yes,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,59.77,187.03
+UNL-0179,Female,1,Yes,No,18,Yes,Yes,Fiber optic,No,No,No,No,No,No,One year,No,Bank transfer (automatic),74.36,1284.99
+UNL-0180,Female,0,No,No,59,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,22.23,1312.56
+UNL-0181,Male,0,No,Yes,6,Yes,Yes,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),63.38,365.97
+UNL-0182,Female,0,No,No,7,Yes,No,DSL,Yes,No,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic),51.97,358.03
+UNL-0183,Male,0,No,Yes,1,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,One year,Yes,Mailed check,91.28,91.76
+UNL-0184,Male,0,No,No,9,Yes,Yes,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),79.66,736.69
+UNL-0185,Male,0,Yes,Yes,68,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,98.56,6684.53
+UNL-0186,Female,0,Yes,No,5,Yes,Yes,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),51.81,267.74
+UNL-0187,Male,0,Yes,No,15,Yes,Yes,DSL,Yes,No,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic),56.72,892.13
+UNL-0188,Female,0,No,No,36,No,No phone service,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic),24.73,907.43
+UNL-0189,Male,0,No,No,9,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Electronic check,78.88,735.86
+UNL-0190,Male,0,Yes,Yes,49,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,One year,No,Credit card (automatic),101.0,5133.58
+UNL-0191,Female,0,Yes,No,3,Yes,No,Fiber optic,No,Yes,No,Yes,No,Yes,Two year,Yes,Mailed check,88.54,263.36
+UNL-0192,Male,0,Yes,No,21,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Two year,No,Electronic check,94.79,2054.17
+UNL-0193,Female,0,Yes,No,54,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,Two year,Yes,Credit card (automatic),90.53,5130.78
+UNL-0194,Female,0,No,Yes,57,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No,Two year,Yes,Electronic check,91.45,5101.6
+UNL-0195,Female,0,No,No,7,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,24.28,177.71
+UNL-0196,Male,0,No,No,9,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,One year,No,Credit card (automatic),84.92,765.6
+UNL-0197,Female,1,No,No,62,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),20.66,1232.72
+UNL-0198,Male,0,No,No,58,No,No phone service,DSL,No,No,No,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),53.28,3066.71
+UNL-0199,Male,0,Yes,No,1,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),82.48,85.52
+UNL-0200,Female,0,Yes,No,1,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),44.64,46.22
+UNL-0201,Female,0,No,No,27,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,One year,Yes,Electronic check,89.84,2359.99
+UNL-0202,Male,0,Yes,Yes,23,Yes,Yes,DSL,Yes,No,No,Yes,Yes,No,One year,No,Bank transfer (automatic),66.92,1549.36
+UNL-0203,Female,0,No,No,53,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),101.44,5609.17
+UNL-0204,Female,0,No,No,55,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,Two year,Yes,Mailed check,72.79,4091.83
+UNL-0205,Male,0,No,No,41,Yes,No,DSL,Yes,No,Yes,Yes,Yes,No,Two year,No,Bank transfer (automatic),74.05,3011.83
+UNL-0206,Male,0,No,Yes,5,Yes,No,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check,80.16,381.87
+UNL-0207,Female,1,No,No,5,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check,83.8,429.6
+UNL-0208,Female,0,No,No,38,No,No phone service,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),50.59,1881.89
+UNL-0209,Male,1,No,No,71,Yes,No,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,No,Electronic check,79.2,5395.01
+UNL-0210,Female,0,No,No,32,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,27.48,892.24
+UNL-0211,Female,1,Yes,No,68,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Two year,No,Credit card (automatic),75.08,5166.01
+UNL-0212,Male,0,No,No,55,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,20.7,1147.89
+UNL-0213,Female,0,Yes,No,1,Yes,No,Fiber optic,No,No,No,No,No,No,One year,Yes,Electronic check,70.99,71.64
+UNL-0214,Female,0,No,No,13,Yes,Yes,DSL,Yes,No,No,No,No,Yes,One year,Yes,Credit card (automatic),65.17,881.31
+UNL-0215,Male,0,No,No,8,Yes,No,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),57.15,437.3
+UNL-0216,Male,0,Yes,No,52,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Electronic check,101.16,5176.79
+UNL-0217,Male,0,No,Yes,10,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),72.78,706.36
+UNL-0218,Female,0,No,Yes,69,Yes,Yes,DSL,Yes,No,Yes,No,Yes,No,One year,No,Credit card (automatic),68.87,4884.99
+UNL-0219,Female,0,Yes,Yes,41,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,Yes,Two year,Yes,Electronic check,90.89,3680.3
+UNL-0220,Male,1,Yes,Yes,39,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,No,Two year,No,Credit card (automatic),91.41,3519.02
+UNL-0221,Female,0,Yes,Yes,52,Yes,No,DSL,No,Yes,No,Yes,Yes,Yes,One year,No,Electronic check,74.65,3895.16
+UNL-0222,Male,0,Yes,No,39,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic),104.74,4046.8
+UNL-0223,Male,0,Yes,No,10,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,102.54,1045.72
+UNL-0224,Female,0,No,No,5,Yes,Yes,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,64.87,321.95
+UNL-0225,Female,0,Yes,No,11,Yes,No,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check,52.03,571.73
+UNL-0226,Female,0,Yes,No,56,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,25.5,1358.64
+UNL-0227,Male,0,Yes,No,44,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,97.48,4348.45
+UNL-0228,Male,0,No,Yes,6,No,No phone service,DSL,No,No,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),37.71,216.8
+UNL-0229,Male,0,No,No,55,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,Two year,Yes,Credit card (automatic),86.22,4925.01
+UNL-0230,Female,1,Yes,Yes,8,Yes,No,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,61.75,478.63
+UNL-0231,Female,0,No,Yes,4,Yes,No,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),60.99,234.0
+UNL-0232,Male,0,Yes,No,3,Yes,Yes,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,No,Electronic check,66.54,200.0
+UNL-0233,Female,0,Yes,No,11,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),27.99,306.76
+UNL-0234,Female,0,No,Yes,69,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,No,Two year,No,Credit card (automatic),92.88,6338.07
+UNL-0235,Male,0,Yes,Yes,7,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic),90.62,629.67
+UNL-0236,Male,1,Yes,No,3,No,No phone service,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),40.45,125.52
+UNL-0237,Male,0,Yes,No,21,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),51.31,1120.56
+UNL-0238,Male,1,No,No,46,Yes,No,DSL,No,Yes,Yes,Yes,No,Yes,One year,Yes,Electronic check,70.42,3154.39
+UNL-0239,Male,1,No,No,17,Yes,Yes,DSL,No,No,No,Yes,No,No,Two year,No,Electronic check,54.66,894.77
+UNL-0240,Male,0,No,No,66,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),21.62,1408.51
+UNL-0241,Male,0,No,No,19,Yes,Yes,DSL,No,No,No,No,No,No,Two year,Yes,Credit card (automatic),50.29,999.77
+UNL-0242,Male,0,Yes,Yes,10,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),85.6,884.08
+UNL-0243,Male,0,Yes,Yes,6,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,73.48,419.04
+UNL-0244,Male,0,Yes,No,55,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,One year,No,Credit card (automatic),79.26,4300.32
+UNL-0245,Male,0,No,No,65,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,Two year,Yes,Credit card (automatic),90.39,5776.17
+UNL-0246,Female,0,Yes,No,11,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,68.13,785.47
+UNL-0247,Female,1,Yes,No,3,Yes,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,No,Mailed check,58.02,169.69
+UNL-0248,Female,1,No,No,38,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check,86.18,3170.37
+UNL-0249,Female,0,Yes,No,2,Yes,No,DSL,No,Yes,No,Yes,No,No,Month-to-month,No,Credit card (automatic),59.19,115.57
+UNL-0250,Male,0,Yes,No,70,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,No,Two year,Yes,Mailed check,84.87,5716.48
